@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "levelwright-steam"
-version = "0.0.1"
+version = "0.0.2"
 description = "Levelwright: Hermes plugin for Steam library, playtime, achievements, and ProtonDB compatibility — placeholder release"
 readme = "README.md"
 requires-python = ">=3.11"

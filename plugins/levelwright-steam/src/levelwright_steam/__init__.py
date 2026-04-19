@@ -6,4 +6,4 @@ ratings. See ADR-0002 and ADR-0010 at
 https://github.com/levelwright/levelwright.
 """
 
-__version__ = "0.0.1"
+__version__ = "0.0.2"
