@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "levelwright-steam"
+version = "0.0.1"
+description = "Levelwright: Hermes plugin for Steam library, playtime, achievements, and ProtonDB compatibility — placeholder release"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Levelwright contributors" }]
+keywords = ["gaming", "steam", "protondb", "hermes-agent", "steam-deck"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/levelwright/levelwright"
+Documentation = "https://github.com/levelwright/levelwright/blob/main/DESIGN.md"
+Repository = "https://github.com/levelwright/levelwright"
+Issues = "https://github.com/levelwright/levelwright/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/levelwright_steam"]
